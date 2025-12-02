@@ -1,0 +1,98 @@
+Script started on Thu Nov 20 11:33:33 2025
+[1m[7m%[27m[1m[0m                                                                                ]7;file://sedins-MacBook-Pro-5.local/Users/naveen/Desktop/Learnings%20/Hands%20on/Daily%20tasks[0m[27m[24m[Jnaveen@sedins-MacBook-Pro-5 Daily tasks % [K[?2004hppython3[?2004l
+Python 3.10.11 (v3.10.11:7d4cc5aa85, Apr  4 2023, 19:05:19) [Clang 13.0.0 (clang-1300.0.29.30)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> list1 = [1,2,3,4,5,6,7,8,9,0]
+>>> list1
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 0]
+>>> list1[0]
+1
+>>> list2 = ["naveen", 24, "data scientist", "chennai", "black"]
+>>> list2[-1]
+'black'
+>>> list1[2:7]
+[3, 4, 5, 6, 7]
+>>> list2[::-1]
+['black', 'chennai', 'data scientist', 24, 'naveen']
+>>> list1.append(100)
+>>> list1
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 100]
+>>> list1.pop()
+100
+>>> list1.pop()[10G[K
+[1, 2, 3, 4, 5, 6, 7, 8, 9, 0]
+>>> list1.insert(2, "inserted")
+>>> 
+>>> list1
+[1, 2, 'inserted', 3, 4, 5, 6, 7, 8, 9, 0]
+>>> list2.remove("black")
+>>> list3[K2
+['naveen', 24, 'data scientist', 'chennai']
+>>> list2.pop(1)
+24
+>>> list2
+['naveen', 'data scientist', 'chennai']
+>>> list1 + list2
+[1, 2, 'inserted', 3, 4, 5, 6, 7, 8, 9, 0, 'naveen', 'data scientist', 'chennai']
+>>> list3 = list1+list2
+>>> list3
+[1, 2, 'inserted', 3, 4, 5, 6, 7, 8, 9, 0, 'naveen', 'data scientist', 'chennai']
+>>> list1 * 2
+[1, 2, 'inserted', 3, 4, 5, 6, 7, 8, 9, 0, 1, 2, 'inserted', 3, 4, 5, 6, 7, 8, 9, 0]
+>>> "naveen" in list2
+True
+>>> 100 in list1
+False
+>>> max(list1)
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+TypeError: '>' not supported between instances of 'str' and 'int'
+>>> list1
+[1, 2, 'inserted', 3, 4, 5, 6, 7, 8, 9, 0]
+>>> list2[K1.ren[Ko[Kmove(2)
+>>> lis[Kst1
+[1, 'inserted', 3, 4, 5, 6, 7, 8, 9, 0]
+>>> list1.remove(2)2)[K")i)n)s)e)r)t)e)d)"))
+>>> list1.remove("inserted")[10G[K.remove(2)[10G[K[5G[4@max([14G)
+9
+>>> del list1[1]
+>>> list1
+[1, 4, 5, 6, 7, 8, 9, 0]
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> t = (10, 20, 30)
+>>> t[0]
+10
+>>> t[0:2]
+(10, 20)
+>>> 20 in t
+True
+>>> t = t + (40,)
+>>> t
+(10, 20, 30, 40)
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> 
+>>> s = {1, 2, 3, 3}
+>>> s
+{1, 2, 3}
+>>> 
+>>> 
+>>> 
+>>> a = {1, 2, 3}
+>>> b = {3, 4, 5}
+>>> 
+>>> a.union(b)   [K)
+{1, 2, 3, 4, 5}
+>>> a.difference(b)
+{1, 2}
+>>> exot[K[Kit()
+[1m[7m%[27m[1m[0m                                                                                ]7;file://sedins-MacBook-Pro-5.local/Users/naveen/Desktop/Learnings%20/Hands%20on/Daily%20tasks[0m[27m[24m[Jnaveen@sedins-MacBook-Pro-5 Daily tasks % [K[?2004h

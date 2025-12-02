@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "description": "Buy milk",
+        "status": "pending",
+        "priority": "medium",
+        "due_date": "28/11/2025"
+    },
+    {
+        "id": 2,
+        "description": "Finish hr thing",
+        "status": "pending",
+        "priority": "High",
+        "due_date": null
+    },
+    {
+        "id": 3,
+        "description": "Finish hr thing",
+        "status": "pending",
+        "priority": "medium",
+        "due_date": null
+    }
+]

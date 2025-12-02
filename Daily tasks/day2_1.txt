@@ -1,0 +1,80 @@
+Script started on Wed Nov 19 11:19:20 2025
+[1m[7m%[27m[1m[0m                                                                                ]7;file://sedins-MacBook-Pro-5.local/Users/naveen/Desktop/Learnings%20/Hands%20on/Daily%20tasks[0m[27m[24m[Jnaveen@sedins-MacBook-Pro-5 Daily tasks % [K[?2004hPPython    P  ppython2 3[?2004l
+Python 3.10.11 (v3.10.11:7d4cc5aa85, Apr  4 2023, 19:05:19) [Clang 13.0.0 (clang-1300.0.29.30)] on darwin
+Type "help", "copyright", "credits" or "license" for more information.
+>>> 5 > 2
+True
+>>> 10 == 10
+True
+>>> 10 == 10
+True
+>>> 10 -[K== '10'
+False
+>>> (5 > 3) and (2 == 2)
+True
+>>> not True
+False
+>>> not (5 > 3)
+False
+>>> name = "Alice"
+>>> if name == "Alice":
+...     print("Hi Alice")
+... else:
+...     print("Hello stranger")
+... 
+Hi Alice
+>>> if a [K[K[Kn[Ka = 0 
+>>> if a = 0:
+  File "<stdin>", line 1
+    if a = 0:
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+>>> if a ==0:
+... print("zero")
+  File "<stdin>", line 2
+    print("zero")
+    ^
+IndentationError: expected an indented block after 'if' statement on line 1
+>>> print("zero")[5Gif a ==0:[K
+... if a ==0:[5G[K    [K...[9Gprint("Zero")
+... else:
+...     [K...[9Gprint("Non zero")
+... 
+Zero
+>>> 
+>>> 
+>>> 
+>>> 
+>>> print("Multiplication table")
+Multiplication table
+>>> n = 2
+>>> for i in range(1, 11):
+...     [K...[9G    print(n, "x", i, "=", n * i)
+... 
+2 x 1 = 2
+2 x 2 = 4
+2 x 3 = 6
+2 x 4 = 8
+2 x 5 = 10
+2 x 6 = 12
+2 x 7 = 14
+2 x 8 = 16
+2 x 9 = 18
+2 x 10 = 20
+>>> 
+>>> 
+>>> [13Gprint(n, "x", i, "=", n * i)[5Gfor i in range(1, 11):[K
+...     [K...[9Gprint(f"i[K{i} * {n}, [K[K} = {n*i}")
+... 
+1 * 2 = 2
+2 * 2 = 4
+3 * 2 = 6
+4 * 2 = 8
+5 * 2 = 10
+6 * 2 = 12
+7 * 2 = 14
+8 * 2 = 16
+9 * 2 = 18
+10 * 2 = 20
+>>> exit()
+[1m[7m%[27m[1m[0m                                                                                ]7;file://sedins-MacBook-Pro-5.local/Users/naveen/Desktop/Learnings%20/Hands%20on/Daily%20tasks[0m[27m[24m[Jnaveen@sedins-MacBook-Pro-5 Daily tasks % [K[?2004h
